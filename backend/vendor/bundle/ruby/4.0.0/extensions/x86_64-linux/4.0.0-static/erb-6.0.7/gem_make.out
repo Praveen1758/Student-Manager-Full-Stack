@@ -1,0 +1,22 @@
+current directory: /home/gs/Project/assign_2/vendor/bundle/ruby/4.0.0/gems/erb-6.0.7/ext/erb/escape
+/usr/local/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/gs/Project/assign_2/vendor/bundle/ruby/4.0.0/gems/erb-6.0.7/ext/erb/escape
+make -j3 DESTDIR\= sitearchdir\=./.gem.20260822-216223-ulxfek sitelibdir\=./.gem.20260822-216223-ulxfek clean
+make: warning: -j3 forced in submake: resetting jobserver mode.
+
+current directory: /home/gs/Project/assign_2/vendor/bundle/ruby/4.0.0/gems/erb-6.0.7/ext/erb/escape
+make -j3 DESTDIR\= sitearchdir\=./.gem.20260822-216223-ulxfek sitelibdir\=./.gem.20260822-216223-ulxfek
+make: warning: -j3 forced in submake: resetting jobserver mode.
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/gs/Project/assign_2/vendor/bundle/ruby/4.0.0/gems/erb-6.0.7/ext/erb/escape
+make -j3 DESTDIR\= sitearchdir\=./.gem.20260822-216223-ulxfek sitelibdir\=./.gem.20260822-216223-ulxfek install
+make: warning: -j3 forced in submake: resetting jobserver mode.
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260822-216223-ulxfek/erb
+
+current directory: /home/gs/Project/assign_2/vendor/bundle/ruby/4.0.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260822-216223-ulxfek sitelibdir\=./.gem.20260822-216223-ulxfek clean
